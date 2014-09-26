@@ -1,5 +1,3 @@
-#part 1: git 
-
 ##download git 
 
 - go to 
@@ -83,6 +81,4 @@
 
 	* NOTE: MAKE SURE YOU HAVE THE "/" 
 	* this tells git that the current branch you are on (master), should track the branch in origin called master. 
-
-##learn some unix 
 
