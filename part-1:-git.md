@@ -1,7 +1,3 @@
-#FRC Java API and git Introduction 
-
-----
-
 #part 1: git 
 
 ##download git 
