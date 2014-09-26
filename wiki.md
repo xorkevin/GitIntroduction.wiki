@@ -1,16 +1,14 @@
 #FRC Java API and git Introduction 
 
+//kevin wang 
+
 ----
 
 #part 1: git 
 
 ##download git 
 
-- go to 
-
-		http://git-scm.com/ 
-
-	and hit the huge download button. 
+- go to [http://git-scm.com/](http://git-scm.com/) and hit the huge download button. 
 
 - run the installer and once you get to the _Select Components_ section, make sure the following are selected: 
 
