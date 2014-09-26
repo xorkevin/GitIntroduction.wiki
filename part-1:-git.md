@@ -21,11 +21,11 @@
 
 	* this for windows 
 
-		Checkout Windows-style, commit Unix-style line endings 
+			Checkout Windows-style, commit Unix-style line endings 
 
 	* this for mac / linux / unix - based 
 
-		Checkout as-is, commit Unix-style line endings 
+			Checkout as-is, commit Unix-style line endings 
 
 - congratulations, git is set up. 
 
