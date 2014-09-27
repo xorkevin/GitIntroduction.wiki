@@ -1,5 +1,7 @@
 #part 2: learning bash 
 
+####kevin wang 
+
 ##What is Bash? 
 
 Unix was one of the first revolutionary operating systems. It has evolved into many other OSes including Mac OSX and Linux. At the center of the Unix user interface is the Bourne shell command line interface. 

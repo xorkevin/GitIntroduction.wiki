@@ -1,5 +1,7 @@
 #part 1: git set up 
 
+####kevin wang 
+
 ##Download git 
 
 - go to [http://git-scm.com/](http://git-scm.com/) and hit the huge download button. 

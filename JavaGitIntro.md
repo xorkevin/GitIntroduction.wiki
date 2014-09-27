@@ -2,6 +2,10 @@
 
 ----
 
--evhs robotics 
+###evhs robotics 
 
-//kevin wang 
+####kevin wang 
+
+
+[[Part1GitSetup]] 
+[[Part2LearningBash]]
