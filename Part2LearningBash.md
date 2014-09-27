@@ -1,7 +1,5 @@
 #part 2: learning bash 
 
-####kevin wang 
-
 ##What is Bash? 
 
 Unix was one of the first revolutionary operating systems. It has evolved into many other OSes including Mac OSX and Linux. At the center of the Unix user interface is the Bourne shell command line interface. 
@@ -10,7 +8,7 @@ bash - Bourne-again shell - is the command line interface (cli) that you have be
 
 ##Basic Bash Commands 
 
-there are several basic commands in bash: 
+there are several basic commands in bash, used to navigate directories 
 
 - ls 
 	- list 
@@ -80,7 +78,16 @@ there are several basic commands in bash:
 
 - **PROTIP**: pressing tab after typing part of a command or file name will auto-complete as much of the rest of the text as possible until bash cannot determine which filename you are referring to. 
 
-- cat _file\_name_ 
+- less _file\_name_ 
+	- prints out the contents of a file and allows forward and backward navigation through the text. 
+	- you can navigate the file using up, down, left, and right arrows 
+	- j navigates one line down, k navigates one line up 
+	- f (forward) navigates one page down, b (back) navigates one page up 
+	- q quits less 
+	- h displays help
+	- history: the program "less" evolved from "more" which is simpler and has less features. so sometimes less really is more. 
 
-- vi _file\_name_ 
+- OPTIONAL: vi _file\_name_ 
+	- starts vim, a text editor. 
+	- [Vim tutorial](http://www.openvim.com/tutorial.html), since there are a lot of shortcut keys to memorize 
 
