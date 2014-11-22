@@ -28,15 +28,19 @@
 - congratulations, git is set up. 
 		
 
-##cloning this repository onto your computer 
+##create a github account 
 
-- create a directory called FRCIntroduction somewhere on your computer (though not necessary, it is good to have the directory name match the repository name for clarity) 
+- self explanatory... 
+
+##cloning a repository onto your computer 
+
+- create a directory called TestRepo somewhere on your computer (though not necessary, it is good to have the directory name match the repository name for clarity) 
 
 - navigate to the directory, right click inside it and select the option _git bash_
 
 - you should be presented with:  
 
-		user@computername /C/path/to/your/FRCIntroduction 
+		user@computername /C/path/to/your/TestRepo 
 		$ 
 
 	* the dollar is a prompt saying that one can type there 
@@ -49,12 +53,12 @@
 
 - now one should see 
 
-		user@computername /C/path/to/your/FRCIntroduction (master) 
+		user@computername /C/path/to/your/TestRepo (master) 
 		$ 
 
 	* notice (master). this indicates branch name, which we will go into later. 
 
-- go to the right sidebar of the repository page where there is a box 
+- go to the right sidebar of the [TestRepo repository page](https://github.com/EVHSRobotics/TestRepo) where there is a box 
 
 		You can clone with HTTPS, SSH, or Subversion.
 

@@ -8,6 +8,8 @@ This part will go more in depth into the fundamental aspects of git.
 
 ##Committing 
 
+
+
 - git status 
 - git add 
 - git commit 
