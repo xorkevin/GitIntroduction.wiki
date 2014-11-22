@@ -30,7 +30,7 @@
 
 ##cloning this repository onto your computer 
 
-- create a directory called FRCInformation somewhere on your computer (though not necessary, it is good to have the directory name match the repository name for clarity) 
+- create a directory called FRCIntroduction somewhere on your computer (though not necessary, it is good to have the directory name match the repository name for clarity) 
 
 - navigate to the directory, right click inside it and select the option _git bash_
 
@@ -54,11 +54,11 @@
 
 	* notice (master). this indicates branch name, which we will go into later. 
 
-- go to the right sidebar of the repository page where there is a box and 
+- go to the right sidebar of the repository page where there is a box 
 
 		You can clone with HTTPS, SSH, or Subversion.
 
-- click on HTTPS and copy the url in the box 
+	and click on HTTPS and copy the url in the box 
 
 - type in the command line 
 
