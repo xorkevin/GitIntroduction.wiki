@@ -54,7 +54,7 @@
 
 	* notice (master). this indicates branch name, which we will go into later. 
 
-- go to the right sidebar on this page where there is a box and 
+- go to the right sidebar of the repository page where there is a box and 
 
 		You can clone with HTTPS, SSH, or Subversion.
 
