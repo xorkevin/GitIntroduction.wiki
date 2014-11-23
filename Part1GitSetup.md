@@ -13,24 +13,26 @@
 
 - when confronted with the _Adjusting your PATH environment_ section, select: 
 		
-		Use Git from the Windows Command Prompt 
+	- [x] Use Git from the Windows Command Prompt 
 
 - on _Configuring the line ending conversions_, select: 
 
 	* this for windows 
 
-			Checkout Windows-style, commit Unix-style line endings 
+		- [x] Checkout Windows-style, commit Unix-style line endings 
 
 	* this for mac / linux / unix - based 
 
-			Checkout as-is, commit Unix-style line endings 
+		- [x] Checkout as-is, commit Unix-style line endings 
 
 - congratulations, git is set up. 
 		
 
-##create a github account 
+##create a Github account 
 
 - self explanatory... 
+
+- quick note: Github is not the same as git. git is the open source software that you just downloaded. Github is the most popular host for hosting git projects. 
 
 ##cloning a repository onto your computer 
 

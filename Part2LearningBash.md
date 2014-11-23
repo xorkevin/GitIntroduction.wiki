@@ -10,84 +10,92 @@ bash - Bourne-again shell - is the command line interface (cli) that you have be
 
 there are several basic commands in bash, used to navigate directories 
 
-- ls 
-	- list 
-	- lists the items in the current directory of which its path is shown above the $ prompt 
+###ls 
+- list 
 
-		example:
+lists the items in the current directory of which its path is shown above the $ prompt 
+
+example:
  
-			user@computername /C/path/to/directory 
-			$ ls 
-			main.java 
-			README.md 
-			source 
+	user@computername /C/path/to/directory 
+	$ ls 
+	main.java 
+	README.md 
+	source 
 
-- cd _directory\_name_ 
-	- change directory 
-	- changes the directory  to the specified name 
-	- directory name may be absolute or relative 
+###cd _directory\_name_ 
+- change directory 
 
-		absolute example: 
+changes the directory  to the specified name 
 
-			user@computername /C/path/to/directory 
-			$ ls 
-			main.java 
-			README.md 
-			source 
+- directory name may be absolute or relative 
 
-			user@computername /C/path/to/directory 
-			$ cd /C/path/to/directory/source 
+absolute example: 
 
-			user@computername /C/path/to/directory/source 
-			$ 
+	user@computername /C/path/to/directory 
+	$ ls 
+	main.java 
+	README.md 
+	source 
 
-		relative example: 
+	user@computername /C/path/to/directory 
+	$ cd /C/path/to/directory/source 
 
-			user@computername /C/path/to/directory 
-			$ ls 
-			main.java 
-			README.md 
-			source 
+	user@computername /C/path/to/directory/source 
+	$ 
 
-			user@computername /C/path/to/directory 
-			$ cd source 
+relative example: 
 
-			user@computername /C/path/to/directory/source 
-			$ 
+	user@computername /C/path/to/directory 
+	$ ls 
+	main.java 
+	README.md 
+	source 
 
-	- there are also two special directories: "." and ".." 
+	user@computername /C/path/to/directory 
+	$ cd source 
+
+	user@computername /C/path/to/directory/source 
+	$ 
+
+there are also two special directories: "." and ".." 
 	
-		- "." is the current directory 
-		- ".." is the parent directory 
+- "." is the current directory 
+- ".." is the parent directory 
 
-		example "." : 
+example "." : 
 
-			user@computername /C/path/to/directory 
-			$ cd . 
+	user@computername /C/path/to/directory 
+	$ cd . 
 
-			user@computername /C/path/to/directory 
-			$ 
+	user@computername /C/path/to/directory 
+	$ 
 
-		example ".." : 
+example ".." : 
 
-			user@computername /C/path/to/directory 
-			$ cd .. 
+	user@computername /C/path/to/directory 
+	$ cd .. 
 
-			user@computername /C/path/to
-			$ 
+	user@computername /C/path/to
+	$ 
 
-- **PROTIP**: pressing tab after typing part of a command or file name will auto-complete as much of the rest of the text as possible until bash cannot determine which filename you are referring to. 
+**PROTIP**: Pressing tab after typing part of a command or file name will auto-complete as much of the rest of the text as possible until bash cannot determine which filename you are referring to. 
 
-- less _file\_name_ 
-	- prints out the contents of a file and allows forward and backward navigation through the text. 
-	- you can navigate the file using up, down, left, and right arrows 
-	- j navigates one line down, k navigates one line up 
-	- f (forward) navigates one page down, b (back) navigates one page up 
-	- q quits less 
-	- h displays help
-	- history: the program "less" evolved from "more" which is simpler and has less features. so sometimes less really is more. 
+###less _file\_name_ 
 
-- OPTIONAL: vi _file\_name_ 
-	- starts vim, a text editor. 
-	- [Vim tutorial](http://www.openvim.com/tutorial.html), since there are a lot of shortcut keys to memorize 
+prints out the contents of a file and allows forward and backward navigation through the text. 
+
+- you can navigate the file using up, down, left, and right arrows 
+- j navigates one line down, k navigates one line up 
+- f (forward) navigates one page down, b (back) navigates one page up 
+- q quits less 
+- h displays help
+
+Fun fact: The program "less" evolved from "more" which is simpler and has less features. So sometimes less really is more. 
+
+###OPTIONAL: vi _file\_name_ 
+
+starts vim, a text editor. 
+
+- [Vim tutorial](http://www.openvim.com/tutorial.html), since there are a lot of shortcut keys to memorize 
 
