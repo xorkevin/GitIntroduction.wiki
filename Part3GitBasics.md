@@ -20,7 +20,7 @@ Committing is the process by which changes that have been made to the files are 
 
 - add your name underneath the current list of names like so 
 
-		- first_name last_name 
+		- [x] first_name last_name 
 
 	and save the file. 
 
