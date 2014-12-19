@@ -79,7 +79,10 @@ example ".." :
 	user@computername /C/path/to
 	$ 
 
-**PROTIP**: Pressing tab after typing part of a command or file name will auto-complete as much of the rest of the text as possible until bash cannot determine which filename you are referring to. 
+**PROTIP**: 
+
+ - Pressing TAB after typing part of a command or file name will auto-complete as much of the rest of the text as possible until bash cannot determine which filename you are referring to. 
+ - Pressing TAB after a partial completion of text will automatically invoke the _ls_ command showing you what files/directories are in the directory path you have typed so far. 
 
 ###less _file\_name_ 
 
