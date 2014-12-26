@@ -20,7 +20,9 @@ Committing is the process by which changes that have been made to the files are 
 
 - add your name underneath the current list of names like so 
 
-		- [x] first_name last_name 
+	```
+	- [x] first_name last_name 
+	```
 
 	and save the file. 
 
@@ -32,17 +34,19 @@ _git status_ is a simple command to view what files have been changed - added, d
 
 here is some sample output: 
 
-	user@computername /C/path/to/your/TestRepo (master) 
-	$ git status 
-	On branch master 
-	Your branch is up-to-date with 'origin/master'. 
-	Changes not staged for commit: 
-		(use "git add <file>..." to update what will be committed)
-		(use "git checkout -- <file>..." to discard changes in working directory) 
-	
-			modified: 	README.md 
-	
-	no changes added to commit (use "git add" and/or "git commit -a") 
+```bash
+user@computername /C/path/to/your/TestRepo (master) 
+$ git status 
+On branch master 
+Your branch is up-to-date with 'origin/master'. 
+Changes not staged for commit: 
+	(use "git add <file>..." to update what will be committed)
+	(use "git checkout -- <file>..." to discard changes in working directory) 
+
+		modified: 	README.md 
+
+no changes added to commit (use "git add" and/or "git commit -a") 
+```
 
 As you can see, git states that it is tracking origin (aka the repository hosted on Github) for changes on the branch master. It then states that, in this case, your local repository is up-to-date with the repository on Github. 
 
