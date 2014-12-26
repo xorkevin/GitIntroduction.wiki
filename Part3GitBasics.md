@@ -6,11 +6,11 @@ By now, you should have already cloned the repository from part 1.
 
 This part will go into more depth about the fundamental aspects of git. 
 
-* one note before we start: This tutorial merely covers the basics. If there are any other questions about git, the command line tool _git help_ is your friend. 
+* one note before we start: This tutorial merely covers the basics. If there are any other questions about git, the command line tool *git help* is your friend. 
 
 ##Committing 
 
-Committing is the process by which changes that have been made to the files are recognized by git and saved  as a commit into the _Git Log_. 
+Committing is the process by which changes that have been made to the files are recognized by git and saved  as a commit into the *Git Log*. 
 
 ###prerequisite steps 
 
@@ -30,7 +30,7 @@ Committing is the process by which changes that have been made to the files are 
 
 ###git status 
 
-_git status_ is a simple command to view what files have been changed - added, deleted, or modified. It also shows what remote branch it is tracking. 
+*git status* is a simple command to view what files have been changed - added, deleted, or modified. It also shows what remote branch it is tracking. 
 
 here is some sample output: 
 
@@ -52,11 +52,11 @@ As you can see, git states that it is tracking origin (aka the repository hosted
 
 Next, it shows what files you have changed and even helpfully suggests a few commands (git add, git commit) which will be covered later. 
 
-_git status_ is a helpful command in determining what files you have changed since the last commit, and determine if there were any changes made to the Github repository since you last obtained the files from the server. 
+*git status* is a helpful command in determining what files you have changed since the last commit, and determine if there were any changes made to the Github repository since you last obtained the files from the server. 
 
-###git add [options: -A ] _file\_name_
+###git add [options: -A ] *file_name*
 
-_git add_ is used to add files to the next commit 
+*git add* is used to add files to the next commit 
 
 here is the syntax: 
 
@@ -67,8 +67,8 @@ $ git add file_name
 
 **PROTIP**: 
 
- - one can use TAB to complete file names here too 
- - using the flag _-A_ will add all modified, changed, and deleted files to the next commit 
+ - one can use *TAB* to complete file names here too 
+ - using the flag *-A* will add all modified, changed, and deleted files to the next commit 
 	 - An example: 
 		
 		```bash	
@@ -76,9 +76,9 @@ $ git add file_name
 		$ git add -A  
 		```
 
-###git reset _file\_name_ 
+###git reset *file_name* 
 
-_git reset_ will remove the file from the current commit 
+*git reset* will remove the file from the current commit 
 
 some syntax and output: 
 
@@ -89,9 +89,9 @@ Unstaged changes after reset:
 M 		README.md 
 ```
 
-###git commit [options: -m <'_the message_'> ] 
+###git commit [options: -m <'*the message*'> ] 
 
-_git commit_ commits the changes, modifications, and deletions of your files followed with a message description of the alterations to your local git repository 
+*git commit* commits the changes, modifications, and deletions of your files followed with a message description of the alterations to your local git repository 
 
 For git commit, it is better to use the -m flag and just type your commit message in the command line 
 
@@ -106,18 +106,18 @@ $ git commit -m'test commit'
 
 ###git log 
 
-_git log_ shows a list of commits in descending order (displays scrollable less style viewer if the list of commits extends beyond the height of the terminal window - remember, press _q_ to quit the viewer) 
+*git log* shows a list of commits in descending order (displays scrollable less style viewer if the list of commits extends beyond the height of the terminal window - remember, press _q_ to quit the viewer) 
 
 ###gitk 
 
-_gitk_ provides a better graphical user interface to replace _git log_. It shows a list of commits as well as branching (which we will get into later). 
+*gitk* provides a better graphical interface to replace *git log*. It shows a list of commits as well as branching (which we will get into later). 
 
 
 ##Pushing and Pulling Basics 
 
-###git push [options: -u] [_remote\_repo\_name_ [_remote\_branch\_name_ ] ] 
+###git push [options: -u] [*remote_repo_name* [*remote_branch_name* ] ] 
 
-_git push_ will take your local repository and push it to the remote repository specified (in this case Github). 
+*git push* will take your local repository and push it to the remote repository specified (in this case Github). 
 
 Syntax: 
 
@@ -128,7 +128,7 @@ Syntax:
 	$ git push -u origin master 
 	```
 
-	The _-u_ flag tells git that the local branch should track the remote branch for changes and to set _origin master_ as the default remote branch to push to. 
+	The *-u* flag tells git that the local branch should track the remote branch for changes and to set *origin master* as the default remote branch to push to. 
 
  - for the second (and later commits): 
 
@@ -143,9 +143,9 @@ Syntax:
 
  - An error may arise stating that there are changes on the remote and that the local is not up-to-date. In this case perform a git pull, or more recommended with more complex problems: a git fetch, diff, and merge as shown in the next part to update the local branch before pushing once more. 
 
-###git pull [_remote\_repo\_name_ [_remote\_branch\_name_ ] ]
+###git pull [*remote_repo_name* [*remote_branch_name* ] ]
 
-_git pull_ pulls files from the remote repository and merges them with your local files. 
+*git pull* pulls files from the remote repository and merges them with your local files. 
 
 **IMPORTANT NOTE** 
 

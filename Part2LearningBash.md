@@ -16,14 +16,16 @@ there are several basic commands in bash, used to navigate directories
 lists the items in the current directory of which its path is shown above the $ prompt 
 
 example:
- 
-	user@computername /C/path/to/directory 
-	$ ls 
-	main.java 
-	README.md 
-	source 
 
-###cd _directory\_name_ 
+```bash 
+user@computername /C/path/to/directory 
+$ ls 
+main.java 
+README.md 
+source 
+```
+
+###cd *directory_name* 
 - change directory 
 
 changes the directory  to the specified name 
@@ -32,31 +34,35 @@ changes the directory  to the specified name
 
 absolute example: 
 
-	user@computername /C/path/to/directory 
-	$ ls 
-	main.java 
-	README.md 
-	source 
+```bash
+user@computername /C/path/to/directory 
+$ ls 
+main.java 
+README.md 
+source 
 
-	user@computername /C/path/to/directory 
-	$ cd /C/path/to/directory/source 
+user@computername /C/path/to/directory 
+$ cd /C/path/to/directory/source 
 
-	user@computername /C/path/to/directory/source 
-	$ 
+user@computername /C/path/to/directory/source 
+$ 
+```
 
 relative example: 
 
-	user@computername /C/path/to/directory 
-	$ ls 
-	main.java 
-	README.md 
-	source 
+```bash
+user@computername /C/path/to/directory 
+$ ls 
+main.java 
+README.md 
+source 
 
-	user@computername /C/path/to/directory 
-	$ cd source 
+user@computername /C/path/to/directory 
+$ cd source 
 
-	user@computername /C/path/to/directory/source 
-	$ 
+user@computername /C/path/to/directory/source 
+$ 
+```
 
 there are also two special directories: "." and ".." 
 	
@@ -65,26 +71,30 @@ there are also two special directories: "." and ".."
 
 example "." : 
 
-	user@computername /C/path/to/directory 
-	$ cd . 
+```bash
+user@computername /C/path/to/directory 
+$ cd . 
 
-	user@computername /C/path/to/directory 
-	$ 
+user@computername /C/path/to/directory 
+$ 
+```
 
 example ".." : 
 
-	user@computername /C/path/to/directory 
-	$ cd .. 
+```bash
+user@computername /C/path/to/directory 
+$ cd .. 
 
-	user@computername /C/path/to
-	$ 
+user@computername /C/path/to
+$ 
+```
 
 **PROTIP**: 
 
  - Pressing TAB after typing part of a command or file name will auto-complete as much of the rest of the text as possible until bash cannot determine which filename you are referring to. 
  - Pressing TAB after a partial completion of text will automatically invoke the _ls_ command showing you what files/directories are in the directory path you have typed so far. 
 
-###less _file\_name_ 
+###less *file_name* 
 
 prints out the contents of a file and allows forward and backward navigation through the text. 
 
@@ -96,7 +106,7 @@ prints out the contents of a file and allows forward and backward navigation thr
 
 Fun fact: The program "less" evolved from "more" which is simpler and has less features. So sometimes less really is more. 
 
-###OPTIONAL: vi _file\_name_ 
+###OPTIONAL: vi *file_name* 
 
 starts vim, a text editor. 
 
