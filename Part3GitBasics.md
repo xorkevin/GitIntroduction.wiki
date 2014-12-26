@@ -60,17 +60,21 @@ _git add_ is used to add files to the next commit
 
 here is the syntax: 
 
-	user@computername /C/path/to/your/TestRepo (master) 
-	$ git add _file_name_  
+```bash
+user@computername /C/path/to/your/TestRepo (master) 
+$ git add file_name  
+```
 
 **PROTIP**: 
 
  - one can use TAB to complete file names here too 
  - using the flag _-A_ will add all modified, changed, and deleted files to the next commit 
 	 - An example: 
-			
-			user@computername /C/path/to/your/TestRepo (master) 
-			$ git add -A  
+		
+		```bash	
+		user@computername /C/path/to/your/TestRepo (master) 
+		$ git add -A  
+		```
 
 ###git reset _file\_name_ 
 
@@ -78,11 +82,12 @@ _git reset_ will remove the file from the current commit
 
 some syntax and output: 
 
-	user@computername /C/path/to/your/TestRepo (master) 
-	$ git reset _file_name_ 
-	Unstaged changes after reset: 
-	M 		README.md 
-
+```bash
+user@computername /C/path/to/your/TestRepo (master) 
+$ git reset file_name 
+Unstaged changes after reset: 
+M 		README.md 
+```
 
 ###git commit [options: -m <'_the message_'> ] 
 
@@ -92,11 +97,12 @@ For git commit, it is better to use the -m flag and just type your commit messag
 
 syntax and output of a commit: 
 
-	user@computername /C/path/to/your/TestRepo (master) 
-	$ git commit -m'test commit' 
-	[master k512aoe] test commit 
-	 1 file changed, 1 insertion(+) 
-
+```bash
+user@computername /C/path/to/your/TestRepo (master) 
+$ git commit -m'test commit' 
+[master k512aoe] test commit 
+ 1 file changed, 1 insertion(+) 
+```
 
 ###git log 
 
@@ -116,16 +122,20 @@ _git push_ will take your local repository and push it to the remote repository 
 Syntax: 
 
  - for the first commit: 
-	
-		user@computername /C/path/to/your/TestRepo (master) 
-		$ git push -u origin master 
+
+	```bash
+	user@computername /C/path/to/your/TestRepo (master) 
+	$ git push -u origin master 
+	```
 
 	The _-u_ flag tells git that the local branch should track the remote branch for changes and to set _origin master_ as the default remote branch to push to. 
 
  - for the second (and later commits): 
 
-		user@computername /C/path/to/your/TestRepo (master) 
-		$ git push 
+	```bash
+	user@computername /C/path/to/your/TestRepo (master) 
+	$ git push 
+	```
 
 	Since the branch already has a default remote branch to push to, it will automatically push to origin master in this case. 
 
@@ -145,25 +155,31 @@ Syntax:
 
  - general: 
 
-		user@computername /C/path/to/your/TestRepo (master) 
-		$ git pull 
+	```bash
+	user@computername /C/path/to/your/TestRepo (master) 
+	$ git pull 
+	```
 
  - if default remote repository has not been specified 
 
-		user@computername /C/path/to/your/TestRepo (master) 
-		$ git pull origin master 
+	```bash
+	user@computername /C/path/to/your/TestRepo (master) 
+	$ git pull origin master 
+	```
 
 ##A Stereotypical commit Process
 
-	user@computername /C/path/to/your/TestRepo (master) 
-	$ git add -A 
-	
-	user@computername /C/path/to/your/TestRepo (master) 
-	$ git commit -m'test commit' 
-	[master k512aoe] test commit 
-	 1 file changed, 1 insertion(+) 
+```bash
+user@computername /C/path/to/your/TestRepo (master) 
+$ git add -A 
 
-	user@computername /C/path/to/your/TestRepo (master) 
-	$ git push 
+user@computername /C/path/to/your/TestRepo (master) 
+$ git commit -m'test commit' 
+[master k512aoe] test commit 
+ 1 file changed, 1 insertion(+) 
+
+user@computername /C/path/to/your/TestRepo (master) 
+$ git push 
+```
 
 ##Resetting 
