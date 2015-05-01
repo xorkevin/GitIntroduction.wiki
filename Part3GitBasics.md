@@ -54,7 +54,7 @@ Next, it shows what files you have changed and even helpfully suggests a few com
 
 `git status` is a helpful command in determining what files you have changed since the last commit, and determine if there were any changes made to the Github repository since you last obtained the files from the server.
 
-###`git add [options: -A ] *file_name*`
+###`git add (-A) *file_name*`
 
 `git add` is used to add files to the next commit
 
@@ -67,8 +67,8 @@ $ git add file_name
 
 **PROTIP**:
 
- - one can use *TAB* to complete file names here too
- - using the flag *-A* will add all modified, changed, and deleted files to the next commit
+ - one can use `TAB` to complete file names here too
+ - using the flag `-A` will add all modified, changed, and deleted files to the next commit
 	 - An example:
 
 		```bash
