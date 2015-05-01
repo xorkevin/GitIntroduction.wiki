@@ -1,8 +1,8 @@
-#git Introduction 
+#git Introduction
 
 ----
 
-###kevin wang 
+###kevin wang
 
-1. [[Git Setup|Part1GitSetup]] 
-1. [[Learning Bash|Part2LearningBash]]
+1. [[Git Setup|Part1GitSetup]]
+- [[Learning Bash|Part2LearningBash]]

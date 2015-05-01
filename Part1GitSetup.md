@@ -1,102 +1,101 @@
-#part 1: git set up 
+#part 1: git set up
 
-##Download git 
+##Download git
 
-- go to [http://git-scm.com/](http://git-scm.com/) and hit the huge download button. 
+1. go to [http://git-scm.com/](http://git-scm.com/) and hit the huge download button.
 
-- run the installer and once you get to the _Select Components_ section, make sure the following are selected: 
+- run the installer and once you get to the _Select Components_ section, make sure the following are selected:
 
-	- [x] Windows Explorer integration 
-		- [x] Advanced context menu (git-cheetah plugin) 
-	- [x] Associate .git* configuration files with the default text editor 
-	- [x] Associate .sh files to be run with Bash 
+	- [x] Windows Explorer integration
+		- [x] Advanced context menu (git-cheetah plugin)
+	- [x] Associate .git* configuration files with the default text editor
+	- [x] Associate .sh files to be run with Bash
 
-- when confronted with the _Adjusting your PATH environment_ section, select: 
-		
-	- [x] Use Git from the Windows Command Prompt 
+- when confronted with the _Adjusting your PATH environment_ section, select:
 
-- on _Configuring the line ending conversions_, select: 
+	- [x] Use Git from the Windows Command Prompt
 
-	- this for windows 
+- on _Configuring the line ending conversions_, select:
 
-		- [x] Checkout Windows-style, commit Unix-style line endings 
+	- this for windows
 
-	- this for mac / linux / unix - based 
+		- [x] Checkout Windows-style, commit Unix-style line endings
 
-		- [x] Checkout as-is, commit Unix-style line endings 
+	- this for mac / linux / unix - based
 
-- congratulations, git is set up. 
-		
+		- [x] Checkout as-is, commit Unix-style line endings
 
-##create a Github account 
+- congratulations, git is set up.
 
-- self explanatory... 
 
-- quick note: Github is not the same as git. git is the open source software that you just downloaded. Github is the most popular host for hosting git projects. 
+##create a Github account
 
-##cloning a repository onto your computer 
+self explanatory...
 
-- create a directory called TestRepo somewhere on your computer (though not necessary, it is good to have the directory name match the repository name for clarity) 
+- quick note: Github is not the same as git. git is the open source software that you just downloaded. Github is the most popular host for hosting git projects.
+
+##cloning a repository onto your computer
+
+1. create a directory called TestRepo somewhere on your computer (though not necessary, it is good to have the directory name match the repository name for clarity)
 
 - navigate to the directory, right click inside it and select the option _git bash_
 
 - you should be presented with:  
-	
-	```bash
-	user@computername /C/path/to/your/TestRepo 
-	$ 
-	```
-
-	- the dollar is a prompt saying that one can type there 
-
-- type in the command line 
 
 	```bash
-	git init 
+user@computername /C/path/to/your/TestRepo
+$
 	```
 
-	and press enter. this initializes git inside this directory. 
+	- the dollar is a prompt saying that one can type there
 
-- now one should see 
+- type in the command line
 
 	```bash
-	user@computername /C/path/to/your/TestRepo (master) 
-	$ 
+git init
 	```
 
-	- notice (master). this indicates branch name, which we will go into later. 
+	and press enter. this initializes git inside this directory.
 
-- go to the right sidebar of the [TestRepo repository page](https://github.com/EVHSRobotics/TestRepo) where there is a box 
+- now one should see
 
 	```bash
-	You can clone with HTTPS, SSH, or Subversion.
+user@computername /C/path/to/your/TestRepo (master)
+$
 	```
 
-	and click on HTTPS and copy the url in the box 
+	- notice "(master)". this indicates branch name, which we will go into later.
 
-- type in the command line 
+- go to the right sidebar of the [TestRepo repository page](https://github.com/EVHSRobotics/TestRepo) where there is a box
 
 	```bash
-	git remote add origin **the url that you copied** 
+You can clone with HTTPS, SSH, or Subversion.
 	```
 
-	- hint: you can paste by right clicking on the top window bar of the command line, hovering over edit, and clicking paste. 
-	- this command tells git that there is an remote repository at the specified url and gives it the name origin (by convention, origin is the name of the main external repository used) 
+	and click on HTTPS and copy the url in the box
 
-- then type 
+- type in the command line
 
 	```bash
-	git pull origin master 
+git remote add origin **the url that you copied**
 	```
 
-	- this tells git to go to origin (which is the remote repository you specified earlier) and find the master branch. it will then pull the contents from that branch to your current local branch (which is master, if you remember from step 5). To reiterate: you are pulling contents from the server (origin) onto your local machine. 
+	- hint: you can paste by pressing the insert key after copying some text.
+	- this command tells git that there is an remote repository at the specified url and gives it the name origin (by convention, origin is the name of the main external repository used)
 
-- type 
+- then type
 
 	```bash
-	git branch -u origin/master 
+git pull origin master
 	```
 
-	- NOTE: MAKE SURE YOU HAVE THE "/" 
-	- this tells git that the current branch you are on (master), should track the branch in origin called master. 
+	- this tells git to go to origin (which is the remote repository you specified earlier) and find the master branch. it will then pull the contents from that branch to your current local branch (which is master, if you remember from step 5). To reiterate: you are pulling contents from the server (origin) onto your local machine.
 
+- type
+
+	```bash
+git branch -u origin/master
+	```
+
+	- NOTE: MAKE SURE YOU HAVE THE "/"
+	- this tells git that the current branch you are on (master), should track the branch in origin called master.
